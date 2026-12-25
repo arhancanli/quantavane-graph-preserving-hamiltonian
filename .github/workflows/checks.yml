@@ -1,0 +1,40 @@
+name: Checks
+on:
+  push:
+    paths: ['programs/**', 'paper/main.tex', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# run_and_check.sh requires exactly one RESULT line in the whole output, the line "RESULT ALL CHECKS PASSED",
+# and stops if the program ends with an error or if the word FAILED occurs.
+jobs:
+  programs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install NumPy, SciPy, mpmath, python-flint
+        run: python3 -m pip install numpy scipy mpmath python-flint
+      - name: cell_direct.py, numbers for N up to 205, ball arithmetic, controls
+        run: ./run_and_check.sh python3 cell_direct.py
+      - name: tail_hand.py, all N from 200 with the bound proved by hand, control
+        run: ./run_and_check.sh python3 tail_hand.py
+      - name: tail_balls.py, all N from 16 with a bound in ball arithmetic, control
+        run: ./run_and_check.sh python3 tail_balls.py
+      - name: tail_direct.py, exact coefficients against the direct computation, controls
+        run: ./run_and_check.sh python3 tail_direct.py
+      - name: point.py, inequalities at one point of the family, controls
+        run: ./run_and_check.sh python3 point.py
+      - name: closed_forms.py, closed forms against finite matrices, floating point, controls
+        run: ./run_and_check.sh python3 closed_forms.py
+      - name: family_spins.py, leading operator near the family at finite spins, floating point, controls
+        run: ./run_and_check.sh python3 family_spins.py
+      - name: finite_spins.py, first numbers at finite spins, floating point, controls
+        run: ./run_and_check.sh python3 finite_spins.py

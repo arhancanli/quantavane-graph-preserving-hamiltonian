@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: "If you use this paper or the programs, please cite them as below. The operator is from T. Thiemann, arXiv:2003.13622, and goes back to K. Giesel and T. Thiemann, gr-qc/0607099 and arXiv:1206.3807."
+title: "A symmetric Hamiltonian of loop quantum gravity that keeps the graph is not essentially self-adjoint on a special graph with four vertices"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-26
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-graph-preserving-hamiltonian"
+preferred-citation:
+  type: article
+  title: "A symmetric Hamiltonian of loop quantum gravity that keeps the graph is not essentially self-adjoint on a special graph with four vertices"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-graph-preserving-hamiltonian"
+references:
+  - type: article
+    title: "Canonical quantum gravity, constructive QFT, and renormalisation"
+    authors:
+      - family-names: Thiemann
+        given-names: Thomas
+    year: 2020
+    url: "https://arxiv.org/abs/2003.13622"
+  - type: article
+    title: "Algebraic quantum gravity (AQG). I. Conceptual setup"
+    authors:
+      - family-names: Giesel
+        given-names: Kristina
+      - family-names: Thiemann
+        given-names: Thomas
+    year: 2007
+    url: "https://arxiv.org/abs/gr-qc/0607099"
+  - type: article
+    title: "Scalar material reference systems and loop quantum gravity"
+    authors:
+      - family-names: Giesel
+        given-names: Kristina
+      - family-names: Thiemann
+        given-names: Thomas
+    year: 2015
+    url: "https://arxiv.org/abs/1206.3807"
+  - type: article
+    title: "Quantum spin dynamics (QSD) II"
+    authors:
+      - family-names: Thiemann
+        given-names: Thomas
+    year: 1998
+    url: "https://arxiv.org/abs/gr-qc/9606090"
+  - type: article
+    title: "The symmetric Hamiltonian constraint of loop quantum gravity is not essentially self-adjoint: vertices of valence three"
+    authors:
+      - family-names: Canli
+        given-names: Arhan
+        affiliation: Quantavane
+    year: 2026
+    url: "https://github.com/arhancanli/quantavane-thiemann-constraint-uniqueness"
